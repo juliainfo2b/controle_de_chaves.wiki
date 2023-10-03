@@ -6,3 +6,5 @@
 |Aluno | Eu, como aluno, gostaria que o sistema da chave fosse rápido e seguro | 0
 |Coordenador | Eu, como coordenador, gostaria que o tempo do lab fosse cronometrado | 0
 |Usuário | Eu, como servidor, desejo fácil acesso as chaves | 0
+
+# Diagrama
