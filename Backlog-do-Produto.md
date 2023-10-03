@@ -8,3 +8,4 @@
 |Usuário | Eu, como servidor, desejo fácil acesso as chaves | 0
 
 # Diagrama
+![image](https://github.com/juliainfo2b/controle_de_chaves/assets/144709118/ecbdc06f-a7f2-425e-84ad-683f017ab87f)
