@@ -8,3 +8,4 @@ A direção busca uma solução em software para substituir a forma manual de id
 
 O software, a ser implementado, deve permitir identificar o servidor e/ou aluno da posse de chave, assim como quando(data e hora) esta foi entregue e devolvida. A solução não implementa a reserva de espaços da escola.
 ## 1.3 Visão Geral
+Este documento descreve os detalhes sobre as características do software do gerenciamento de chaves a ser desenvolvido, especificando os problemas que estimularam a criação dessa solução em software. O documento é dividido da seguinte maneira: inicialmente é especificado qual problema motivou o desenvolvimento da solução, em seguida as partes interessadas são descritas, e por fim todos os recursos, restrições e requisitos do produto são apresentados.
