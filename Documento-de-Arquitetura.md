@@ -5,6 +5,7 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 # 2. Visão dos Casos de Uso
 
+![image](https://github.com/juliainfo2b/controle_de_chaves/assets/144709118/a24a62f6-f1ba-4956-bf45-9b91c4cb112c)
 ## 2.1 Atores de Casos de Uso
 
 ## 2.2 Descrições de Casos de Uso
