@@ -1,9 +1,10 @@
 # 1. Introdução
-# 1.1 Propósito
-| Identificador | História | Pontuação
-|---------- | ---------- | ----------
-|Vigilante | Eu, como vigilante, gostaria de cadastrar o aluno/monitor com a matrícula para a entrega da chave, e que as chaves fossem devolvidas no final | 0
-|Professor | Eu, como professor, gostaria que tivesse uma notificação mostrando a matrícula e a chave do lab, e saber quais chaves estão disponíveis | 0
-|Aluno | Eu, como aluno, gostaria que o sistema da chave fosse rápido e seguro | 0
-|Coordenador | Eu, como coordenador, gostaria que o tempo do lab fosse cronometrado | 0
-|Usuário | Eu, como servidor, desejo fácil acesso as chaves | 0
+## 1.1 Propósito
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento de uma solução para o gerenciamento do controle de chaves.
+## 1.2 Escopo
+Este projeto tem como finalidade suprir a necessidade de controle e gerenciamento da entrega e posse das chaves dos setores na escola.
+
+A direção busca uma solução em software para substituir a forma manual de identificaçãode da entrega e posse das chaves em seus servidores e alunos.
+
+O software, a ser implementado, deve permitir identificar o servidor e/ou aluno da posse de chave, assim como quando(até a hora) esta foi entregue e devolvida. A solução não implementa a reserva de espaços da escola.
+##1.3 Visão Geral
