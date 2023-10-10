@@ -13,3 +13,8 @@ Este documento descreve os detalhes sobre as características do software do ger
 ## 2.1 Oportunidade de negócios
 
 ## 2.2 Instrução do problema
+| O problema seria | dificuldade de controlar/monitorar entrega das chaves dos setores |
+| ---------- | ---------- |
+| que afeta | professores, alunos, servidores |
+| cujo impacto é | atrasar aula, não ter limpeza dos ambientes, não saber com quem está, troca de fechadura |
+| e uma boa solução seria | uma aplicação web/mobile para cadastro das chaves e dos responsáveis |
