@@ -12,3 +12,4 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 # 3. Visão Lógica
 ## 3.1 Classe
+![image](https://github.com/juliainfo2b/controle_de_chaves/assets/144709118/ca291c16-ed12-428e-9e11-b1daf211f79d)
