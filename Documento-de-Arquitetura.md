@@ -9,7 +9,8 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## 2.1 Atores de Casos de Uso
 | Ator | Descrição |
 |---------- | ---------- |
-|Vigilante | Eu, como vigilante, gostaria de cadastrar o aluno/monitor com a matrícula para a entrega da chave, e que as chaves fossem devolvidas no final 
+|Coordenador | 
+|Professor | 
 ## 2.2 Descrições de Casos de Uso
 
 # 3. Visão Lógica
