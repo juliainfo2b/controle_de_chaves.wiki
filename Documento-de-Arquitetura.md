@@ -7,8 +7,8 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 ![image](https://github.com/juliainfo2b/controle_de_chaves/assets/144709118/a24a62f6-f1ba-4956-bf45-9b91c4cb112c)
 ## 2.1 Atores de Casos de Uso
-| Identificador | História | Pontuação
-|---------- | ---------- | ----------
+| Ator | Descrição |
+|---------- | ---------- |
 |Vigilante | Eu, como vigilante, gostaria de cadastrar o aluno/monitor com a matrícula para a entrega da chave, e que as chaves fossem devolvidas no final 
 ## 2.2 Descrições de Casos de Uso
 
