@@ -9,10 +9,10 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## 2.1 Atores de Casos de Uso
 | Ator | Descrição |
 |---------- | ---------- |
-|Coordenador | |
-|Professor | |
-|Vigilante | |
-|Usuário | |
+| Coordenador | Cadastra os dados do corpo docente e discente, consulta a posse das chaves |
+| Professor | Autorização e solicitação de chaves |
+| Vigilante | Registra a posse das chaves |
+| Usuário | Intercede a posse das chaves |
 ## 2.2 Descrições de Casos de Uso
 
 # 3. Visão Lógica
