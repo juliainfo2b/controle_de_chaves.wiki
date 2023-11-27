@@ -9,8 +9,10 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 ## 2.1 Atores de Casos de Uso
 | Ator | Descrição |
 |---------- | ---------- |
-|Coordenador | 
-|Professor | 
+|Coordenador | |
+|Professor | |
+|Vigilante | |
+|Usuário | |
 ## 2.2 Descrições de Casos de Uso
 
 # 3. Visão Lógica
