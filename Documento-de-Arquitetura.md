@@ -14,7 +14,13 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 | Vigilante | Registra a posse das chaves |
 | Usuário | Intercede a posse das chaves |
 ## 2.2 Descrições de Casos de Uso
-
+| Caso de uso | Descrição |
+|---------- | ---------- |
+| Login| Usuário informar matricula e senha para entrar no sistema|
+| Transferir chaves | Autorização e solicitação de chaves |
+| Pesquisar posse de chaves| Registra a posse das chaves |
+| Cadastrar a posse da chave | Intercede a posse das chaves |
+| Devolver chave| Intercede a posse das chaves |
 # 3. Visão Lógica
 ## 3.1 Classe
 ![image](https://github.com/juliainfo2b/controle_de_chaves/assets/144709118/48e15f84-2ab3-418a-8097-286ad9790b74)
