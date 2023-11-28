@@ -24,3 +24,9 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 # 3. Visão Lógica
 ## 3.1 Classe
 ![image](https://github.com/juliainfo2b/controle_de_chaves/assets/144709118/48e15f84-2ab3-418a-8097-286ad9790b74)
+
+## 3.2 Colaboração entre Classes
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar suas funções dentro do sistema.
+
+## 3.2.1 Cartão CRC
+![jl](https://github.com/juliainfo2b/controle_de_chaves/assets/144709118/54aef8a5-358d-4077-8b9f-d60dfcb6bf55)
