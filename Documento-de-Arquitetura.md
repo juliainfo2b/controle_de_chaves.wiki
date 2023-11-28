@@ -33,7 +33,6 @@ Este projeto tem como finalidade suprir a necessidade de controle e gerenciament
 
 ## 3.2.2 Lógica das Responsabilidades
 **Classe:** Posse
-
 **Responsabilidade:** cadastrar() - Cadastrar a posse de uma chave para um usuário.
 
 * Criar um objeto usuário com os dados recebidos.
